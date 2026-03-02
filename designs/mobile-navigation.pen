@@ -1,0 +1,491 @@
+{
+  "version": "2.8",
+  "name": "River Router Mobile - Navigation Structure",
+  "children": [
+    {
+      "type": "frame",
+      "id": "nav-overview",
+      "x": 0,
+      "y": 0,
+      "name": "Navigation Overview",
+      "width": 1200,
+      "height": 900,
+      "fill": "#0F0F0F",
+      "padding": 48,
+      "gap": 32,
+      "children": [
+        {
+          "type": "text",
+          "id": "title",
+          "content": "River Router Mobile — Navigation Structure",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "frame",
+          "id": "phones-row",
+          "layout": "horizontal",
+          "gap": 64,
+          "children": [
+            {
+              "type": "frame",
+              "id": "phone-home",
+              "name": "Home Mode",
+              "width": 320,
+              "height": 640,
+              "fill": "#1A1A1A",
+              "cornerRadius": 32,
+              "stroke": { "thickness": 2, "fill": "#333" },
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "status-bar",
+                  "width": 320,
+                  "height": 44,
+                  "fill": "#1A1A1A",
+                  "layout": "horizontal",
+                  "padding": { "left": 24, "right": 24 },
+                  "justifyContent": "space-between",
+                  "alignItems": "center",
+                  "children": [
+                    { "type": "text", "content": "9:41", "fontSize": 14, "fontWeight": 600, "fill": "#FFF" },
+                    { "type": "frame", "width": 60, "height": 20, "layout": "horizontal", "gap": 6, "children": [
+                      { "type": "icon_font", "iconFontName": "signal", "iconFontFamily": "lucide", "width": 16, "height": 16, "fill": "#FFF" },
+                      { "type": "icon_font", "iconFontName": "wifi", "iconFontFamily": "lucide", "width": 16, "height": 16, "fill": "#FFF" },
+                      { "type": "icon_font", "iconFontName": "battery-full", "iconFontFamily": "lucide", "width": 20, "height": 16, "fill": "#FFF" }
+                    ]}
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "map-area",
+                  "width": 320,
+                  "height": 500,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "colors": [
+                      { "color": "#1E3A5F", "position": 0 },
+                      { "color": "#0D2137", "position": 1 }
+                    ]
+                  },
+                  "layout": "none",
+                  "children": [
+                    { "type": "text", "x": 120, "y": 220, "content": "🗺️ MAP", "fontSize": 24, "fill": "#FFF", "opacity": 0.3 },
+                    {
+                      "type": "frame",
+                      "id": "search-bar-floating",
+                      "x": 16,
+                      "y": 16,
+                      "width": 288,
+                      "height": 48,
+                      "fill": "#1A1A1A",
+                      "cornerRadius": 12,
+                      "layout": "horizontal",
+                      "gap": 12,
+                      "padding": { "left": 16, "right": 16 },
+                      "alignItems": "center",
+                      "effect": { "type": "shadow", "blur": 16, "color": "#00000060" },
+                      "children": [
+                        { "type": "icon_font", "iconFontName": "search", "iconFontFamily": "lucide", "width": 20, "height": 20, "fill": "#888" },
+                        { "type": "text", "content": "Search rivers, lakes...", "fontSize": 14, "fill": "#666" }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "map-controls",
+                      "x": 268,
+                      "y": 80,
+                      "width": 40,
+                      "height": 120,
+                      "fill": "#1A1A1A",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "alignItems": "center",
+                      "gap": 4,
+                      "padding": 8,
+                      "effect": { "type": "shadow", "blur": 8, "color": "#00000040" },
+                      "children": [
+                        { "type": "icon_font", "iconFontName": "plus", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#FFF" },
+                        { "type": "frame", "width": 24, "height": 1, "fill": "#333" },
+                        { "type": "icon_font", "iconFontName": "minus", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#FFF" },
+                        { "type": "frame", "width": 24, "height": 1, "fill": "#333" },
+                        { "type": "icon_font", "iconFontName": "locate", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#3B82F6" }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bottom-nav",
+                  "width": 320,
+                  "height": 80,
+                  "fill": "#1A1A1A",
+                  "layout": "horizontal",
+                  "justifyContent": "space-around",
+                  "alignItems": "center",
+                  "padding": { "bottom": 16 },
+                  "stroke": { "align": "inside", "thickness": 1, "fill": "#333" },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "layout": "vertical",
+                      "alignItems": "center",
+                      "gap": 4,
+                      "children": [
+                        { "type": "icon_font", "iconFontName": "home", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#3B82F6" },
+                        { "type": "text", "content": "Home", "fontSize": 10, "fill": "#3B82F6" }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "layout": "vertical",
+                      "alignItems": "center",
+                      "gap": 4,
+                      "children": [
+                        { "type": "icon_font", "iconFontName": "life-buoy", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#666" },
+                        { "type": "text", "content": "Floater", "fontSize": 10, "fill": "#666" }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "layout": "vertical",
+                      "alignItems": "center",
+                      "gap": 4,
+                      "children": [
+                        { "type": "icon_font", "iconFontName": "waves", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#666" },
+                        { "type": "text", "content": "Whitewater", "fontSize": 10, "fill": "#666" }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "layout": "vertical",
+                      "alignItems": "center",
+                      "gap": 4,
+                      "children": [
+                        { "type": "icon_font", "iconFontName": "anchor", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#666" },
+                        { "type": "text", "content": "Lake", "fontSize": 10, "fill": "#666" }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "layout": "vertical",
+                      "alignItems": "center",
+                      "gap": 4,
+                      "children": [
+                        { "type": "icon_font", "iconFontName": "compass", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#666" },
+                        { "type": "text", "content": "Explorer", "fontSize": 10, "fill": "#666" }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nav-diagram",
+              "name": "Navigation Flow",
+              "width": 500,
+              "height": 640,
+              "fill": "#1A1A1A",
+              "cornerRadius": 16,
+              "padding": 32,
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                { "type": "text", "content": "Navigation Modes", "fontSize": 20, "fontWeight": 700, "fill": "#FFF" },
+                {
+                  "type": "frame",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "layout": "horizontal",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        { "type": "frame", "width": 44, "height": 44, "fill": "#3B82F6", "cornerRadius": 22, "layout": "none", "children": [
+                          { "type": "icon_font", "x": 10, "y": 10, "iconFontName": "home", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#FFF" }
+                        ]},
+                        { "type": "frame", "layout": "vertical", "gap": 4, "children": [
+                          { "type": "text", "content": "Home", "fontSize": 16, "fontWeight": 600, "fill": "#FFF" },
+                          { "type": "text", "content": "Discovery, search, recent trips", "fontSize": 12, "fill": "#888" }
+                        ]}
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "layout": "horizontal",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        { "type": "frame", "width": 44, "height": 44, "fill": "#F97316", "cornerRadius": 22, "layout": "none", "children": [
+                          { "type": "icon_font", "x": 10, "y": 10, "iconFontName": "life-buoy", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#FFF" }
+                        ]},
+                        { "type": "frame", "layout": "vertical", "gap": 4, "children": [
+                          { "type": "text", "content": "Floater", "fontSize": 16, "fontWeight": 600, "fill": "#FFF" },
+                          { "type": "text", "content": "Relaxed river routing, float times", "fontSize": 12, "fill": "#888" }
+                        ]}
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "layout": "horizontal",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        { "type": "frame", "width": 44, "height": 44, "fill": "#EF4444", "cornerRadius": 22, "layout": "none", "children": [
+                          { "type": "icon_font", "x": 10, "y": 10, "iconFontName": "waves", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#FFF" }
+                        ]},
+                        { "type": "frame", "layout": "vertical", "gap": 4, "children": [
+                          { "type": "text", "content": "Whitewater", "fontSize": 16, "fontWeight": 600, "fill": "#FFF" },
+                          { "type": "text", "content": "Rapids, gauges, elevation profiles", "fontSize": 12, "fill": "#888" }
+                        ]}
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "layout": "horizontal",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        { "type": "frame", "width": 44, "height": 44, "fill": "#06B6D4", "cornerRadius": 22, "layout": "none", "children": [
+                          { "type": "icon_font", "x": 10, "y": 10, "iconFontName": "anchor", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#FFF" }
+                        ]},
+                        { "type": "frame", "layout": "vertical", "gap": 4, "children": [
+                          { "type": "text", "content": "Lake", "fontSize": 16, "fontWeight": 600, "fill": "#FFF" },
+                          { "type": "text", "content": "Paddle routes, wind conditions", "fontSize": 12, "fill": "#888" }
+                        ]}
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "layout": "horizontal",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        { "type": "frame", "width": 44, "height": 44, "fill": "#8B5CF6", "cornerRadius": 22, "layout": "none", "children": [
+                          { "type": "icon_font", "x": 10, "y": 10, "iconFontName": "compass", "iconFontFamily": "lucide", "width": 24, "height": 24, "fill": "#FFF" }
+                        ]},
+                        { "type": "frame", "layout": "vertical", "gap": 4, "children": [
+                          { "type": "text", "content": "Explorer", "fontSize": 16, "fontWeight": 600, "fill": "#FFF" },
+                          { "type": "text", "content": "POIs, campgrounds, access points", "fontSize": 12, "fill": "#888" }
+                        ]}
+                      ]
+                    }
+                  ]
+                },
+                { "type": "frame", "width": 400, "height": 1, "fill": "#333" },
+                {
+                  "type": "frame",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    { "type": "text", "content": "UI Patterns", "fontSize": 16, "fontWeight": 600, "fill": "#FFF" },
+                    { "type": "text", "content": "• Bottom nav for mode switching (persistent)", "fontSize": 12, "fill": "#AAA" },
+                    { "type": "text", "content": "• Map is primary view (full screen behind UI)", "fontSize": 12, "fill": "#AAA" },
+                    { "type": "text", "content": "• Bottom sheet for route info & stats", "fontSize": 12, "fill": "#AAA" },
+                    { "type": "text", "content": "• Floating search bar (collapsible)", "fontSize": 12, "fill": "#AAA" },
+                    { "type": "text", "content": "• FABs for quick actions", "fontSize": 12, "fill": "#AAA" },
+                    { "type": "text", "content": "• Swipeable cards for detailed info", "fontSize": 12, "fill": "#AAA" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bottom-sheet-states",
+      "x": 0,
+      "y": 960,
+      "name": "Bottom Sheet States",
+      "width": 1200,
+      "height": 700,
+      "fill": "#0F0F0F",
+      "padding": 48,
+      "gap": 32,
+      "children": [
+        { "type": "text", "content": "Bottom Sheet States", "fontSize": 24, "fontWeight": 700, "fill": "#FFF" },
+        {
+          "type": "frame",
+          "layout": "horizontal",
+          "gap": 48,
+          "children": [
+            {
+              "type": "frame",
+              "name": "Collapsed",
+              "width": 320,
+              "height": 550,
+              "fill": "#1A1A1A",
+              "cornerRadius": 32,
+              "layout": "none",
+              "children": [
+                { "type": "frame", "y": 0, "width": 320, "height": 400, "fill": "#0D2137" },
+                {
+                  "type": "frame",
+                  "y": 380,
+                  "width": 320,
+                  "height": 170,
+                  "fill": "#1A1A1A",
+                  "cornerRadius": { "topLeft": 24, "topRight": 24 },
+                  "padding": 20,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    { "type": "frame", "x": 140, "y": 8, "width": 40, "height": 4, "fill": "#444", "cornerRadius": 2 },
+                    { "type": "text", "content": "James River", "fontSize": 18, "fontWeight": 600, "fill": "#FFF" },
+                    { "type": "text", "content": "Tap to see route details", "fontSize": 12, "fill": "#888" },
+                    {
+                      "type": "frame",
+                      "layout": "horizontal",
+                      "gap": 24,
+                      "children": [
+                        { "type": "frame", "layout": "vertical", "children": [
+                          { "type": "text", "content": "10.6", "fontSize": 24, "fontWeight": 700, "fill": "#3B82F6" },
+                          { "type": "text", "content": "miles", "fontSize": 10, "fill": "#888" }
+                        ]},
+                        { "type": "frame", "layout": "vertical", "children": [
+                          { "type": "text", "content": "3:24", "fontSize": 24, "fontWeight": 700, "fill": "#22C55E" },
+                          { "type": "text", "content": "float time", "fontSize": 10, "fill": "#888" }
+                        ]}
+                      ]
+                    }
+                  ]
+                },
+                { "type": "text", "x": 110, "y": 360, "content": "COLLAPSED", "fontSize": 10, "fontWeight": 600, "fill": "#666" }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Half Expanded",
+              "width": 320,
+              "height": 550,
+              "fill": "#1A1A1A",
+              "cornerRadius": 32,
+              "layout": "none",
+              "children": [
+                { "type": "frame", "y": 0, "width": 320, "height": 250, "fill": "#0D2137" },
+                {
+                  "type": "frame",
+                  "y": 230,
+                  "width": 320,
+                  "height": 320,
+                  "fill": "#1A1A1A",
+                  "cornerRadius": { "topLeft": 24, "topRight": 24 },
+                  "padding": 20,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    { "type": "frame", "x": 140, "y": 8, "width": 40, "height": 4, "fill": "#666", "cornerRadius": 2 },
+                    { "type": "text", "content": "James River", "fontSize": 18, "fontWeight": 600, "fill": "#FFF" },
+                    {
+                      "type": "frame",
+                      "layout": "horizontal",
+                      "gap": 16,
+                      "children": [
+                        { "type": "frame", "width": 130, "height": 64, "fill": "#252525", "cornerRadius": 12, "layout": "vertical", "alignItems": "center", "justifyContent": "center", "children": [
+                          { "type": "text", "content": "10.6", "fontSize": 22, "fontWeight": 700, "fill": "#3B82F6" },
+                          { "type": "text", "content": "miles", "fontSize": 10, "fill": "#888" }
+                        ]},
+                        { "type": "frame", "width": 130, "height": 64, "fill": "#252525", "cornerRadius": 12, "layout": "vertical", "alignItems": "center", "justifyContent": "center", "children": [
+                          { "type": "text", "content": "3:24", "fontSize": 22, "fontWeight": 700, "fill": "#22C55E" },
+                          { "type": "text", "content": "float time", "fontSize": 10, "fill": "#888" }
+                        ]}
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "width": 280,
+                      "height": 80,
+                      "fill": "#252525",
+                      "cornerRadius": 12,
+                      "padding": 16,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        { "type": "text", "content": "ELEVATION PROFILE", "fontSize": 10, "fontWeight": 600, "fill": "#666" },
+                        { "type": "frame", "width": 248, "height": 40, "fill": "#1A1A1A", "cornerRadius": 4 }
+                      ]
+                    },
+                    { "type": "text", "content": "Swipe up for more details", "fontSize": 11, "fill": "#666", "textAlign": "center" }
+                  ]
+                },
+                { "type": "text", "x": 95, "y": 210, "content": "HALF EXPANDED", "fontSize": 10, "fontWeight": 600, "fill": "#666" }
+              ]
+            },
+            {
+              "type": "frame",
+              "name": "Fully Expanded",
+              "width": 320,
+              "height": 550,
+              "fill": "#1A1A1A",
+              "cornerRadius": 32,
+              "layout": "none",
+              "children": [
+                { "type": "frame", "y": 0, "width": 320, "height": 80, "fill": "#0D2137" },
+                {
+                  "type": "frame",
+                  "y": 60,
+                  "width": 320,
+                  "height": 490,
+                  "fill": "#1A1A1A",
+                  "cornerRadius": { "topLeft": 24, "topRight": 24 },
+                  "padding": 20,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    { "type": "frame", "x": 140, "y": 8, "width": 40, "height": 4, "fill": "#888", "cornerRadius": 2 },
+                    { "type": "text", "content": "James River", "fontSize": 18, "fontWeight": 600, "fill": "#FFF" },
+                    { "type": "frame", "width": 280, "height": 1, "fill": "#333" },
+                    { "type": "text", "content": "ROUTE", "fontSize": 10, "fontWeight": 600, "fill": "#666" },
+                    { "type": "frame", "height": 50, "layout": "vertical", "gap": 8, "children": [
+                      { "type": "frame", "layout": "horizontal", "gap": 8, "alignItems": "center", "children": [
+                        { "type": "frame", "width": 10, "height": 10, "fill": "#22C55E", "cornerRadius": 5 },
+                        { "type": "text", "content": "Put-in: Scottsville", "fontSize": 12, "fill": "#FFF" }
+                      ]},
+                      { "type": "frame", "layout": "horizontal", "gap": 8, "alignItems": "center", "children": [
+                        { "type": "frame", "width": 10, "height": 10, "fill": "#EF4444", "cornerRadius": 5 },
+                        { "type": "text", "content": "Take-out: Cartersville", "fontSize": 12, "fill": "#FFF" }
+                      ]}
+                    ]},
+                    { "type": "text", "content": "STATS", "fontSize": 10, "fontWeight": 600, "fill": "#666" },
+                    { "type": "frame", "layout": "horizontal", "gap": 12, "children": [
+                      { "type": "frame", "width": 85, "height": 56, "fill": "#252525", "cornerRadius": 8, "layout": "vertical", "alignItems": "center", "justifyContent": "center", "children": [
+                        { "type": "text", "content": "10.6", "fontSize": 18, "fontWeight": 700, "fill": "#FFF" },
+                        { "type": "text", "content": "miles", "fontSize": 10, "fill": "#888" }
+                      ]},
+                      { "type": "frame", "width": 85, "height": 56, "fill": "#252525", "cornerRadius": 8, "layout": "vertical", "alignItems": "center", "justifyContent": "center", "children": [
+                        { "type": "text", "content": "42", "fontSize": 18, "fontWeight": 700, "fill": "#FFF" },
+                        { "type": "text", "content": "ft drop", "fontSize": 10, "fill": "#888" }
+                      ]},
+                      { "type": "frame", "width": 85, "height": 56, "fill": "#252525", "cornerRadius": 8, "layout": "vertical", "alignItems": "center", "justifyContent": "center", "children": [
+                        { "type": "text", "content": "4.0", "fontSize": 18, "fontWeight": 700, "fill": "#FFF" },
+                        { "type": "text", "content": "ft/mi", "fontSize": 10, "fill": "#888" }
+                      ]}
+                    ]},
+                    { "type": "text", "content": "ELEVATION", "fontSize": 10, "fontWeight": 600, "fill": "#666" },
+                    { "type": "frame", "width": 280, "height": 60, "fill": "#252525", "cornerRadius": 8 },
+                    { "type": "text", "content": "CONDITIONS", "fontSize": 10, "fontWeight": 600, "fill": "#666" },
+                    { "type": "frame", "width": 280, "height": 50, "fill": "#252525", "cornerRadius": 8, "padding": 12, "layout": "horizontal", "justifyContent": "space-between", "alignItems": "center", "children": [
+                      { "type": "text", "content": "Water Level", "fontSize": 12, "fill": "#FFF" },
+                      { "type": "frame", "padding": { "left": 8, "right": 8, "top": 4, "bottom": 4 }, "fill": "#22C55E20", "cornerRadius": 4, "children": [
+                        { "type": "text", "content": "Normal", "fontSize": 11, "fill": "#22C55E" }
+                      ]}
+                    ]}
+                  ]
+                },
+                { "type": "text", "x": 95, "y": 40, "content": "FULLY EXPANDED", "fontSize": 10, "fontWeight": 600, "fill": "#666" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

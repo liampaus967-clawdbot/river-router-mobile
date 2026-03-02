@@ -1,0 +1,26 @@
+name: river_router_mobile
+description: Mobile app for planning float trips with real-time flow data.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mapbox_maps_flutter: ^2.0.0
+  http: ^1.1.0
+  provider: ^6.0.0
+  # Add more as needed
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
